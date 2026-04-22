@@ -1,0 +1,24 @@
+// Animal.cpp
+#include "Animal.h"
+
+Animal::Animal(string id, string name, int age)
+    : id(id), name(name), age(age) {
+}
+
+Animal::~Animal() {}
+
+string Animal::getId() const { return id; }
+string Animal::getName() const { return name; }
+int Animal::getAge() const { return age; }
+
+void Animal::feed() const {
+    cout << name << " (" << getType() << ") has been fed." << endl;
+}
+
+void Animal::displayInfo() const {
+    cout << "\n--- Animal Info ---" << endl;
+    cout << "ID     : " << id << endl;
+    cout << "Name   : " << name << endl;
+    cout << "Age    : " << age << " years" << endl;
+    cout << "Type   : " << getType() << endl;
+}

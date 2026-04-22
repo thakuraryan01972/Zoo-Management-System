@@ -1,0 +1,14 @@
+// Monkey.cpp
+#include "Monkey.h"
+
+Monkey::Monkey(string id, string name, int age)
+    : Animal(id, name, age) {
+}
+
+void Monkey::makeSound() const {
+    cout << name << " the Monkey makes noise: Ooh Ooh Aah Aah!!! 🐵" << endl;
+}
+
+string Monkey::getType() const {
+    return "Monkey";
+}

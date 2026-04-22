@@ -1,0 +1,14 @@
+// Lion.h
+#ifndef LION_H
+#define LION_H
+
+#include "Animal.h"
+
+class Lion : public Animal {
+public:
+    Lion(string id, string name, int age);
+    void makeSound() const override;
+    string getType() const override;
+};
+
+#endif#pragma once

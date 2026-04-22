@@ -1,0 +1,14 @@
+// Elephant.cpp
+#include "Elephant.h"
+
+Elephant::Elephant(string id, string name, int age)
+    : Animal(id, name, age) {
+}
+
+void Elephant::makeSound() const {
+    cout << name << " the Elephant trumpets loudly: TRUMPETTTTT!!! 🐘" << endl;
+}
+
+string Elephant::getType() const {
+    return "Elephant";
+}

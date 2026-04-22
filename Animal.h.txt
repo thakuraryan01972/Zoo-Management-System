@@ -1,0 +1,30 @@
+// Animal.h
+#ifndef ANIMAL_H
+#define ANIMAL_H
+
+#include <string>
+#include <iostream>
+using namespace std;
+
+class Animal {
+protected:
+    string id;
+    string name;
+    int age;
+
+public:
+    Animal(string id, string name, int age);
+    virtual ~Animal();
+
+    string getId() const;
+    string getName() const;
+    int getAge() const;
+
+    virtual void makeSound() const = 0;
+    virtual void feed() const;
+    virtual void displayInfo() const;
+
+    virtual string getType() const = 0;
+};
+
+#endif#pragma once
